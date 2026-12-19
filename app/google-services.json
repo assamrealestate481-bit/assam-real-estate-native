@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "1080415224845",
+    "firebase_url": "https://assamrealestate-a524d-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "assamrealestate-a524d",
+    "storage_bucket": "assamrealestate-a524d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1080415224845:android:01f2f6270732942d204144",
+        "android_client_info": {
+          "package_name": "com.assamrealestate.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBtNxmga7oJiuh1R4p6q6djrcE-ekXxFok"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
